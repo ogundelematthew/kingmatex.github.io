@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Exam Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-box">
+
+  <h1>Exam Completed</h1>
+
+  <h2 id="score"></h2>
+
+  <button onclick="logout()">Logout</button>
+
+</div>
+
+<script>
+
+let result = localStorage.getItem("examScore");
+
+document.getElementById("score").innerHTML =
+"Your Score: " + result;
+
+function logout(){
+
+  window.location.href = "index.html";
+}
+
+</script>
+
+</body>
+</html>
